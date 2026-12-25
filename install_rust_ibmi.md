@@ -13,7 +13,7 @@ enabled=1
 gpgcheck=0
 ```
 
-## Install RUST and related installs
+## Install RUST and related components
 Run the following yum commands from a PASE or SSH terminal.   
 ```
 yum install rust*
