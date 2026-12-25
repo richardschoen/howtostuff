@@ -42,6 +42,6 @@ cargo new hello_world
 cd hello_world
 cargo run
 ```
-You should see: "hello world" if the program runs successfully.   
+You should see: ```hello world``` if the program runs successfully.   
 
 If the app runs as expected, you should be all set to get started working with RUST.
