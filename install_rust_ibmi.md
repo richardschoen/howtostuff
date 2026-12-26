@@ -21,6 +21,11 @@ yum install cargo
 yum install clippy
 yum install clang21*
 ```
+## Also install these two updates or Rust crates may not download
+```
+yum install ca-cert*
+yum install openssl*
+```
 ## Get the appropriate REQUIRED PTFs for libcxx1 to function properly
 ### For 7.6 the PTFs are 
 ```
