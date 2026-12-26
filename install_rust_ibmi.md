@@ -22,7 +22,7 @@ yum install clippy
 yum install clang21*
 ```
 ## Also install these two updates or Rust crates may not download
-A crate is the smallest amount of code that the Rust compiler considers at a time. Crates can contain modules.
+A crate is the smallest amount of code that the Rust compiler considers at a time. Crates can contain modules. Kind of like Rusts version of npm, maven, nugget, etc.
 ```
 yum install ca-cert*
 yum install openssl*
