@@ -51,3 +51,42 @@ cargo run
 You should see: ```hello world``` if the program runs successfully.   
 
 If the app runs as expected, you should be all set to get started working with RUST.
+
+## Additional Note from Massimo Fantin
+Note from Massimo Fantin
+
+Hi Richard,
+
+First of all, thank you for publishing your Rust installation guide for IBM i!
+
+Inspired by your article, I spent part of my Christmas holidays experimenting with native Rust terminal applications on IBM i PASE.
+
+After investigating several compatibility issues, applying IBM's existing crate patches, and developing two additional patches for signal-hook and rustix, I successfully validated:
+
+- Rust and Cargo 1.94.1
+- IBM i 7.5 PASE
+- Crossterm 0.29.0
+- Ratatui 0.30.2
+- Ropey 1.6.1
+- Keyboard input, function keys, Unicode and terminal resizing
+- Installation and execution under a non-privileged IBM i user profile
+
+I have published the results, patches, installation scripts and documentation in an open-source repository:
+
+**https://github.com/openmax/rust-ibmi-pase-compat**
+
+The first experimental release is available under the MIT OR Apache-2.0 dual license:
+
+https://github.com/openmax/rust-ibmi-pase-compat/releases/tag/v0.1.0
+
+My next goal is to develop a native terminal-based IDE for IBM i, supporting RPGLE, SQLRPGLE, DDS and CLLE — something like a modern Turbo Pascal-style development environment for IBM i.
+
+I thought this might be a useful addition to your installation guide for developers interested in building Rust TUI applications on IBM i.
+
+Any feedback or suggestions would be greatly appreciated!
+
+Thanks again for getting me started on this adventure, and Happy New Year!
+
+Massimo Fantin (openmax)
+
+
